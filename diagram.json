@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "author": "Antigravity",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-v1",
+      "id": "esp",
+      "top": 100,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot_volante",
+      "top": -150,
+      "left": -200,
+      "attrs": {
+        "label": "VOLANTE"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot_accel",
+      "top": -50,
+      "left": -200,
+      "attrs": {
+        "label": "ACELERADOR"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot_brake",
+      "top": 50,
+      "left": -200,
+      "attrs": {
+        "label": "FREIO"
+      }
+    },
+    {
+      "type": "wokwi-analog-joystick",
+      "id": "joy1",
+      "top": -50,
+      "left": 250,
+      "attrs": {
+        "label": "MARCHA"
+      }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -150,
+      "left": 100,
+      "attrs": {
+        "label": "ALERTA"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -100,
+      "left": 150,
+      "attrs": {
+        "color": "red",
+        "label": "Status"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:GND.1",
+      "pot_volante:GND",
+      "black",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "esp:3V3",
+      "pot_volante:VCC",
+      "red",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "esp:34",
+      "pot_volante:SIG",
+      "green",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "esp:GND.1",
+      "pot_accel:GND",
+      "black",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "esp:3V3",
+      "pot_accel:VCC",
+      "red",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "esp:35",
+      "pot_accel:SIG",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:GND.1",
+      "pot_brake:GND",
+      "black",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "esp:3V3",
+      "pot_brake:VCC",
+      "red",
+      [
+        "h0"
+      ]
+    ],
+    [
+      "esp:32",
+      "pot_brake:SIG",
+      "green",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:GND.1",
+      "joy1:GND",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:3V3",
+      "joy1:VCC",
+      "red",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:33",
+      "joy1:VERT",
+      "orange",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:25",
+      "joy1:HORZ",
+      "yellow",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:GND.1",
+      "bz1:GND",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:13",
+      "bz1:SIG",
+      "orange",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:GND.1",
+      "led1:C",
+      "black",
+      [
+        "v0"
+      ]
+    ],
+    [
+      "esp:2",
+      "led1:A",
+      "red",
+      [
+        "v0"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}
